@@ -1,0 +1,129 @@
+body{
+    background-color:rgb(251, 219, 242);
+    margin: 0;
+}
+
+.container{
+       width: 100%;
+    max-width: 1000px;
+    margin: 50px auto;
+    border: 2px solid white;
+    background-color: rgb(244, 181, 213);
+}
+.see{
+    
+    justify-content: space-between;
+    padding: 15px 30px;
+    display: flex;
+    text-align: center;
+    
+    
+}
+ h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:whitesmoke;
+    font-size: 40px;
+    font-weight: 700;
+    
+    
+}
+h2 span{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     background: linear-gradient(90deg,#fb87e2,#e808a1,rgb(125, 125, 250));
+      -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+     
+nav ul{
+    
+    gap: 20px;
+    display: flex;
+}
+nav ul li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: white;
+    padding: 16px 18px;
+}
+nav{
+    
+
+    display: flex;
+    font-size: 22px;   
+    margin-top: 30px;
+    margin-right: 90px;
+}
+nav ul li a:hover{
+    color: palevioletred;
+    cursor: pointer;
+
+}
+
+
+.w1{
+    justify-content: space-between;
+    display: flex;
+    padding: 20px 30px;  
+    box-sizing: border-box;
+    align-items: center;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 30px;
+
+}
+.w2{
+    width: 450px;
+}
+.w3 img{
+    width: 450px;
+    margin-right: 40px;
+
+}
+.para{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 42px;
+    color: palevioletred;
+    
+}
+h3{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 30px;
+    line-height: 4px;
+    color: whitesmoke;
+}
+p{
+    font-size: 25px;
+    width: 320px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: whitesmoke;
+}
+
+.pre{
+    
+    font-size: 40px;
+    color: palevioletred;
+}
+
+button{
+   padding: 6px 14px;
+   border-radius: 5px;
+   border: none;
+   color: palevioletred;
+   
+   
+}
+button:hover{
+    background-color: palevioletred;
+    color: whitesmoke;
+    cursor: pointer;
+
+}
+.are img{
+   margin-left: 120px;
+   width: 340px;
+}
+
+
+
